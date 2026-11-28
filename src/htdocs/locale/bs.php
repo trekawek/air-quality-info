@@ -413,4 +413,5 @@ $locale['_widgets'] = [
     ]
 ];
 
+$locale['Number concentration'] = 'Brojčana koncentracija';
 ?>

@@ -399,4 +399,6 @@ $locale['_widgets'] = [
     ]
 ];
 
+$locale['Number concentration'] = 'Aantalconcentratie';
+$locale['News'] = 'Nieuws';
 ?>

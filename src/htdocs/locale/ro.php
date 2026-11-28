@@ -19,6 +19,8 @@ $jsLocale['Very high'] = 'Foarte ridicat';
 $jsLocale['Very low'] = 'Foarte scăzut';
 $jsLocale['DATE_TIME_FORMAT'] = 'dd D MMM HH:mm';
 $jsLocale['DATE_FORMAT'] = 'dd D MMM';
+$jsLocale['Wind speed'] = 'Viteza vântului';
+$jsLocale['Rainfall'] = 'Precipitații';
 
 $locale = array_merge($jsLocale);
 $locale['<meta> tags to be put in the <head> section'] = '<meta> etichete pentru secțiunea <head>';
@@ -370,4 +372,7 @@ $locale['_widgets'] = [
         ]
     ]
 ];
+$locale['Number concentration'] = 'Concentrație numerică';
+$locale['News'] = 'Noutăți';
+$locale['Contact'] = 'Contact';
 ?>

@@ -119,7 +119,7 @@ $locale['Invalid email or password'] = 'Chybný email nebo heslo';
 $locale['Invalid path'] = 'Chybná cesta';
 $locale['JSON field'] = 'JSON field';
 $locale['JSONs'] = 'JSONs';
-// $locale['Last'] = '';
+$locale['Last'] = 'Poslední';
 $locale['Last data'] = 'Poslední data';
 $locale['Last modification'] = 'Poslední úpravy';
 $locale['Last received data'] = 'Poslední přijatá data';
@@ -164,7 +164,7 @@ $locale['Powered by '] = 'Vytvořeno';
 $locale['Radius (m)'] = 'Polomě (m)';
 $locale['Range'] = 'Rozsah';
 // $locale['Reading count'] = '';
-// $locale['Readings'] = '';
+$locale['Readings'] = 'Měření';
 $locale['Redirect home page'] = 'Přesměrovat home page';
 $locale['Received JSONs'] = 'Přijaté JSONs';
 $locale['register'] = 'registrovat';
@@ -386,4 +386,6 @@ $locale['_widgets'] = [
     ]
 ];
 
+$locale['Number concentration'] = 'Početní koncentrace';
+$locale['News'] = 'Novinky';
 ?>

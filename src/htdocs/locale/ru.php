@@ -1,24 +1,26 @@
 <?php
 $jsLocale = array();
-$locale['days'] = 'дни';
-$locale['Are you sure to delete this resource?'] = 'Вы уверены, что хотите удалить этот ресурс?';
-$locale['Days'] = 'Дни';
-$locale['Detector humidity'] = 'Датчик влажности';
-$locale['Detector temperature'] = 'Датчик температуры';
-$locale['High'] = 'Высоко';
-$locale['Humidity'] = 'Влажность';
-$locale['Low'] = 'Низко';
-$locale['Medium'] = 'Средне';
-$locale['Night view'] = 'Ночной режим';
-$locale['PM₁₀ limit'] = 'Предел PM₁₀';
-$locale['PM₂.₅ limit'] = 'Предел PM₂.₅';
-$locale['Pollution level'] = 'Уровень загрязнения';
-$locale['Pressure'] = 'Давление';
-$locale['Temperature'] = 'Температура';
-$locale['Very high'] = 'Очень высоко';
-$locale['Very low'] = 'Очень низко';
-$locale['DATE_TIME_FORMAT'] = 'DATE_TIME_FORMAT';
-$locale['DATE_FORMAT'] = 'DATE_FORMAT';
+$jsLocale['days'] = 'дни';
+$jsLocale['Are you sure to delete this resource?'] = 'Вы уверены, что хотите удалить этот ресурс?';
+$jsLocale['Days'] = 'Дни';
+$jsLocale['Detector humidity'] = 'Датчик влажности';
+$jsLocale['Detector temperature'] = 'Датчик температуры';
+$jsLocale['High'] = 'Высоко';
+$jsLocale['Humidity'] = 'Влажность';
+$jsLocale['Low'] = 'Низко';
+$jsLocale['Medium'] = 'Средне';
+$jsLocale['Night view'] = 'Ночной режим';
+$jsLocale['PM₁₀ limit'] = 'Предел PM₁₀';
+$jsLocale['PM₂.₅ limit'] = 'Предел PM₂.₅';
+$jsLocale['Pollution level'] = 'Уровень загрязнения';
+$jsLocale['Pressure'] = 'Давление';
+$jsLocale['Temperature'] = 'Температура';
+$jsLocale['Very high'] = 'Очень высоко';
+$jsLocale['Very low'] = 'Очень низко';
+$jsLocale['DATE_TIME_FORMAT'] = 'dd D MMM HH:mm';
+$jsLocale['DATE_FORMAT'] = 'dd D MMM';
+$jsLocale['Wind speed'] = 'Скорость ветра';
+$jsLocale['Rainfall'] = 'Осадки';
 
 $locale = array_merge($jsLocale);
 $locale['<meta> tags to be put in the <head> section'] = '<meta> теги, которые следует поместить в раздел <head>';
@@ -406,4 +408,6 @@ $locale['_widgets'] = [
     ]
 ];
 
+$locale['Number concentration'] = 'Счётная концентрация';
+$locale['News'] = 'Новости';
 ?>

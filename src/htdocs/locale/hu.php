@@ -19,6 +19,8 @@ $jsLocale['Very high'] = 'Nagyon magas';
 $jsLocale['Very low'] = 'Nagyon alacsony';
 $jsLocale['DATE_TIME_FORMAT'] = 'dd D MMM HH:mm';
 $jsLocale['DATE_FORMAT'] = 'dd D MMM';
+$jsLocale['Wind speed'] = 'Szélsebesség';
+$jsLocale['Rainfall'] = 'Csapadék';
 
 $locale = array_merge($jsLocale);
 $locale['<meta> tags to be put in the <head> section'] = '<meta> címkék elhelyezése a <head> részben';
@@ -119,7 +121,7 @@ $locale['Invalid email or password'] = 'Érvénytelen email vagy jelszó';
 $locale['Invalid path'] = 'Érvénytelen útvonal';
 $locale['JSON field'] = 'JSON elem';
 $locale['JSONs'] = 'JSON';
-// $locale['Last'] = '';
+$locale['Last'] = 'Utolsó';
 $locale['Last data'] = 'Utolsó adat';
 $locale['Last modification'] = 'Utolsó adat módosítása';
 $locale['Last received data'] = 'Utolsó fogadott adat';
@@ -164,7 +166,7 @@ $locale['Powered by '] = 'Powered by ';
 $locale['Radius (m)'] = 'Sugár (m)';
 $locale['Range'] = 'Távolság';
 // $locale['Reading count'] = '';
-// $locale['Readings'] = '';
+$locale['Readings'] = 'Mérések';
 $locale['Redirect home page'] = 'Honlap átirányítása';
 $locale['Received JSONs'] = 'Fogadott JSON adatok';
 $locale['register'] = 'regisztrálás';
@@ -386,4 +388,6 @@ $locale['_widgets'] = [
     ]
 ];
 
+$locale['Number concentration'] = 'Részecskeszám-koncentráció';
+$locale['News'] = 'Hírek';
 ?>
