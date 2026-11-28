@@ -26,11 +26,11 @@
       <tbody>
         <tr>
           <th scope="row">PM<sub>2.5</sub></th>
-          <td><?php echo round($averages['pm25'], 0); ?><small>&nbsp;µg/m<sup>3</sup></small></td>
+          <td><?php if ($averages['pm25'] === null): ?>-<?php else: ?><?php echo round($averages['pm25'], 0); ?><small>&nbsp;µg/m<sup>3</sup></small><?php endif ?></td>
         </tr>
         <tr>
           <th scope="row">PM<sub>10</sub></th>
-          <td><?php echo round($averages['pm10'], 0); ?><small>&nbsp;µg/m<sup>3</sup></small></td>
+          <td><?php if ($averages['pm10'] === null): ?>-<?php else: ?><?php echo round($averages['pm10'], 0); ?><small>&nbsp;µg/m<sup>3</sup></small><?php endif ?></td>
         </tr>
         <tr>
           <th scope="row"><?php echo __('Days with PM₁₀ above 50µg/m³') ?></th>

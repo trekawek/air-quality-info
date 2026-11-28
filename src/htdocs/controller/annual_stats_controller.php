@@ -12,17 +12,27 @@ class AnnualStatsController extends AbstractController {
     public function index($device) {
         $dailyAvgs = $this->recordModel->getDailyAverages($device['id']);
         $daysWithHighPm10 = 0;
-        $averages = ['pm10' => 0, 'pm25' => 0];
+        $sums = ['pm10' => 0, 'pm25' => 0];
+        $counts = ['pm10' => 0, 'pm25' => 0];
 
         foreach ($dailyAvgs as $dailyAvg) {
             if ($dailyAvg['pm10_avg'] > 50) {
                 $daysWithHighPm10++;
             }
-            $averages['pm10'] += $dailyAvg['pm10_avg'];
-            $averages['pm25'] += $dailyAvg['pm25_avg'];
+            foreach ($sums as $k => $_) {
+                if ($dailyAvg[$k.'_avg'] !== null) {
+                    $sums[$k] += $dailyAvg[$k.'_avg'];
+                    $counts[$k]++;
+                }
+            }
         }
-        $averages['pm10'] /= count($dailyAvgs);
-        $averages['pm25'] /= count($dailyAvgs);
+
+        // A device without any readings in the last year has no daily
+        // averages; report the annual average as unknown instead of dividing by 0.
+        $averages = array();
+        foreach ($sums as $k => $sum) {
+            $averages[$k] = $counts[$k] > 0 ? $sum / $counts[$k] : null;
+        }
 
         $nodeById = $this->deviceHierarchyModel->getAllNodesById($this->userId);
         $path = \AirQualityInfo\Model\DeviceHierarchyModel::calculateDevicePath($nodeById, $device['id']);
