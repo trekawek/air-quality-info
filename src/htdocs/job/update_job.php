@@ -27,6 +27,10 @@ class UpdateJob {
         if (isset($data['sensordatavalues'])) {
             $sensors = $data['sensordatavalues'];
             foreach ($sensors as $row) {
+                // some firmwares omit "value" for sensors without a reading
+                if (!isset($row['value_type']) || !array_key_exists('value', $row)) {
+                    continue;
+                }
                 $value = $row['value'];
                 if ($value !== 'nan') {
                     $map[$row['value_type']] = $value;
