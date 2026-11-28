@@ -14,13 +14,13 @@ $jsLocale['PM₁₀ limit'] = 'Предел PM₁₀';
 $jsLocale['PM₂.₅ limit'] = 'Предел PM₂.₅';
 $jsLocale['Pollution level'] = 'Уровень загрязнения';
 $jsLocale['Pressure'] = 'Давление';
+$jsLocale['Rainfall'] = 'Осадки';
 $jsLocale['Temperature'] = 'Температура';
 $jsLocale['Very high'] = 'Очень высоко';
 $jsLocale['Very low'] = 'Очень низко';
+$jsLocale['Wind speed'] = 'Скорость ветра';
 $jsLocale['DATE_TIME_FORMAT'] = 'dd D MMM HH:mm';
 $jsLocale['DATE_FORMAT'] = 'dd D MMM';
-$jsLocale['Wind speed'] = 'Скорость ветра';
-$jsLocale['Rainfall'] = 'Осадки';
 
 $locale = array_merge($jsLocale);
 $locale['<meta> tags to be put in the <head> section'] = '<meta> теги, которые следует поместить в раздел <head>';
@@ -157,6 +157,8 @@ $locale['Month'] = 'Месяц';
 $locale['Moving average'] = 'Скользящее среднее';
 $locale['Name'] = 'Имя';
 $locale['New password has been set.'] = 'Новый пароль установлен.';
+$locale['News'] = 'Новости';
+$locale['Number concentration'] = 'Счётная концентрация';
 $locale['Only PNGs and SVGs are allowed'] = 'Разрешены только PNG и SVG';
 $locale['Open'] = 'Открыто';
 $locale['Operations'] = 'Операции';
@@ -408,6 +410,4 @@ $locale['_widgets'] = [
     ]
 ];
 
-$locale['Number concentration'] = 'Счётная концентрация';
-$locale['News'] = 'Новости';
 ?>

@@ -14,13 +14,13 @@ $jsLocale['PM₁₀ limit'] = 'Határérték PM₁₀';
 $jsLocale['PM₂.₅ limit'] = 'Határérték PM₂.₅';
 $jsLocale['Pollution level'] = 'Légszennyezés szintje';
 $jsLocale['Pressure'] = 'Légnyomás';
+$jsLocale['Rainfall'] = 'Csapadék';
 $jsLocale['Temperature'] = 'Hőmérséklet';
 $jsLocale['Very high'] = 'Nagyon magas';
 $jsLocale['Very low'] = 'Nagyon alacsony';
+$jsLocale['Wind speed'] = 'Szélsebesség';
 $jsLocale['DATE_TIME_FORMAT'] = 'dd D MMM HH:mm';
 $jsLocale['DATE_FORMAT'] = 'dd D MMM';
-$jsLocale['Wind speed'] = 'Szélsebesség';
-$jsLocale['Rainfall'] = 'Csapadék';
 
 $locale = array_merge($jsLocale);
 $locale['<meta> tags to be put in the <head> section'] = '<meta> címkék elhelyezése a <head> részben';
@@ -146,6 +146,8 @@ $locale['Month'] = 'Hónap';
 $locale['Moving average'] = 'Mozgóátlag';
 $locale['Name'] = 'Név';
 $locale['New password has been set.'] = 'Új jelszó beállítva';
+$locale['News'] = 'Hírek';
+$locale['Number concentration'] = 'Részecskeszám-koncentráció';
 $locale['Only PNGs and SVGs are allowed'] = 'Csak PNG és SVG formátum engedélyezett';
 $locale['Open'] = 'Meglévő';
 $locale['Operations'] = 'Művelet';
@@ -388,6 +390,4 @@ $locale['_widgets'] = [
     ]
 ];
 
-$locale['Number concentration'] = 'Részecskeszám-koncentráció';
-$locale['News'] = 'Hírek';
 ?>

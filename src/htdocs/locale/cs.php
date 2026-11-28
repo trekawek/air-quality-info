@@ -144,6 +144,8 @@ $locale['Month'] = 'Měsíc';
 $locale['Moving average'] = 'Průměr';
 $locale['Name'] = 'Jméno';
 $locale['New password has been set.'] = 'Nové heslo bylo nastaveno';
+$locale['News'] = 'Novinky';
+$locale['Number concentration'] = 'Početní koncentrace';
 $locale['Only PNGs and SVGs are allowed'] = 'Povoleny jsou pouze PNG a SVG';
 $locale['Open'] = 'Otevřeno';
 $locale['Operations'] = 'Činnosti';
@@ -386,6 +388,4 @@ $locale['_widgets'] = [
     ]
 ];
 
-$locale['Number concentration'] = 'Početní koncentrace';
-$locale['News'] = 'Novinky';
 ?>
