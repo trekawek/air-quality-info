@@ -100,7 +100,8 @@ class AbstractController {
     }
 
     private function isDisplayLocations($deviceTree) {
-        $children = $deviceTree['children'];
+        // the root has no 'children' key when the user has no visible devices
+        $children = $deviceTree['children'] ?? array();
         $count = count($children);
         if ($count == 1) {
             return $children[0]['device_id'] === null;

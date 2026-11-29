@@ -197,6 +197,9 @@ class MainController extends AbstractController {
         }
         $nodeById = $this->deviceHierarchyModel->getAllNodesById($this->userId);
         $tree = $this->deviceHierarchyModel->getTree($this->userId, $nodeId);
+        if ($tree === null) {
+            \AirQualityInfo\Lib\Router::send404();
+        }
         $devices = $this->flatTree($tree);
         $data = array();
 

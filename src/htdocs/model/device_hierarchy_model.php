@@ -185,6 +185,10 @@ class DeviceHierarchyModel {
             }
             $nodeByParentId[$parentId][] = $node;
         }
+        if (!isset($nodeById[$rootId])) {
+            // e.g. /all/<node_id> with a node that doesn't exist or belongs to another user
+            return null;
+        }
         $root = $nodeById[$rootId];
         DeviceHierarchyModel::addChildren($root, $nodeByParentId);
         return $root;
