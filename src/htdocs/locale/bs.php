@@ -162,6 +162,7 @@ $locale['Moving average'] = 'Pokretni prosjek';
 $locale['Name'] = 'Ime';
 $locale['New password has been set.'] = 'Nova lozinka je postavljena.';
 $locale['News'] = 'Vijesti';
+$locale['Number concentration'] = 'Brojčana koncentracija';
 $locale['Only PNGs and SVGs are allowed'] = 'Dozvoljeni su samo PNG i SVG';
 $locale['Open'] = 'Otvoreno';
 $locale['Operations'] = 'Operacije';
